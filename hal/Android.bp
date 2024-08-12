@@ -18,6 +18,9 @@ target_board_platform_cc_library_shared {
             },
         },
     },
+    defaults: [
+        "android_hardware_qtiaudio_config_defaults",
+    ],
     relative_install_path: "hw",
     vendor: true,
     owner: "qti",

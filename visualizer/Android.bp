@@ -5,6 +5,9 @@
 
 cc_library_shared {
     name: "libqcomvisualizer",
+    defaults: [
+        "android_hardware_qtiaudio_config_defaults",
+    ],
     relative_install_path: "soundfx",
     vendor: true,
 

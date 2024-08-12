@@ -1,5 +1,8 @@
 cc_defaults {
     name: "qtiaudio_extn_defaults",
+    defaults: [
+        "android_hardware_qtiaudio_config_defaults",
+    ],
 
     cflags: [
         "-Werror",
@@ -165,6 +168,9 @@ cc_library_shared {
 
 cc_library_shared {
     name: "libbatterylistener",
+    defaults: [
+        "android_hardware_qtiaudio_config_defaults",
+    ],
     vendor: true,
 
     srcs: [

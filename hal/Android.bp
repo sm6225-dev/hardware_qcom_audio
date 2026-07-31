@@ -179,3 +179,25 @@ cc_library_shared {
 
     compile_multilib: "both",
 }
+
+cc_library_shared {
+    name: "libpalclient",
+    vendor: true,
+    owner: "qti",
+
+    srcs: [
+        "pal_stub.c",
+    ],
+
+    cflags: [
+        "-Werror",
+        "-Wno-unused-parameter",
+    ],
+
+    shared_libs: [
+        "liblog",
+        "libcutils",
+    ],
+
+    compile_multilib: "both",
+}

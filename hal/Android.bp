@@ -144,3 +144,38 @@ target_board_platform_cc_library_shared {
         integer_overflow: true,
     },
 }
+
+cc_library_shared {
+    name: "libadm",
+    defaults: [
+        "android_hardware_qtiaudio_config_defaults",
+    ],
+    vendor: true,
+    owner: "qti",
+
+    srcs: [
+        "adm.c",
+    ],
+
+    local_include_dirs: [
+        ".",
+    ],
+
+    export_include_dirs: [
+        ".",
+    ],
+
+    cflags: [
+        "-Werror",
+        "-D_GNU_SOURCE",
+        "-Wno-unused-parameter",
+    ],
+
+    shared_libs: [
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+
+    compile_multilib: "both",
+}

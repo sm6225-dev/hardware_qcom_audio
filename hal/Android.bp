@@ -115,6 +115,7 @@ target_board_platform_cc_library_shared {
     ],
 
     header_libs: [
+        "audio_kernel_headers",
         "libhardware_headers",
         "qti_kernel_headers",
     ],

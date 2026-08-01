@@ -47,6 +47,29 @@
 #include <tinyalsa/asoundlib.h>
 #include <tinycompress/tinycompress.h>
 
+#ifndef SND_AUDIOCODEC_AC3
+#define SND_AUDIOCODEC_AC3                   ((__u32) 0x00000015)
+#endif
+#ifndef SND_AUDIOCODEC_EAC3
+#define SND_AUDIOCODEC_EAC3                  ((__u32) 0x00000019)
+#endif
+#ifndef SND_AUDIOCODEC_DTS
+#define SND_AUDIOCODEC_DTS                   ((__u32) 0x00000018)
+#endif
+#ifndef SND_AUDIOCODEC_MP2
+#define SND_AUDIOCODEC_MP2                   ((__u32) 0x00000013)
+#endif
+#ifndef COMPRESSED_TIMESTAMP_FLAG
+#define COMPRESSED_TIMESTAMP_FLAG 0x0001
+#endif
+
+struct snd_codec_metadata {
+    __u32 length;
+    __u32 offset;
+    __u64 timestamp;
+    __u32 reserved[4];
+};
+
 #include <audio_route/audio_route.h>
 #include <audio_utils/ErrorLog.h>
 #include <audio_utils/Statistics.h>

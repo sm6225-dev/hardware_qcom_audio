@@ -11,8 +11,8 @@ cc_defaults {
     include_dirs: [
         "external/tinyalsa/include",
         "external/tinycompress/include",
-        "hardware/qcom-caf/sm8250/audio/hal",
-        "hardware/qcom-caf/sm8250/audio/hal/msm8974",
+        "hardware/qcom-caf/sm6225/audio/hal",
+        "hardware/qcom-caf/sm6225/audio/hal/msm8974",
         "system/media/audio_route/include",
         "system/media/audio_utils/include",
     ],
